@@ -1,16 +1,30 @@
-# React + Vite
+# LearnSphere
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+LearnSphere is an online learning and assessment platform built with React, designed to help students explore courses, track progress, take assessments, and manage their learning activities.
 
-Currently, two official plugins are available:
+### Features
+- Student Dashboard
+- Course Browsing and Details
+- Learning Interface
+- Assessments and Results
+- Student Profile Management
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Tech Stack
+- React.js
+- JavaScript
+- HTML, CSS, Bootstrap
+- React Router
+- Vite
+- Lucide React
 
-## React Compiler
+### Run Locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd learnsphere
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Project Status
+Frontend development in progress. Backend integration using Java Spring Boot and PostgreSQL is planned.
